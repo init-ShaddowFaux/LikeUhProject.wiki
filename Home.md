@@ -7,7 +7,7 @@ Here's what should go on the **Like Uh Wiki™**:
 
 ## **The Like Uh Wiki™: A Compendium of Conscious Uncertainty, like uh...**
 
-**URL:** `wiki.likeuh.biz` (pending domain acquisition, like uh)
+**URL:** `` (pending domain acquisition, like uh)
 
 ---
 
